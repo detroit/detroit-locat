@@ -1,5 +1,11 @@
 # Detroit LOCat Tool
 
+## Moved into Detroit
+
+This repository's code and history are now in the Detroit repository,
+under [`plugins/detroit-locat`](https://github.com/detroit/detroit/tree/master/plugins/detroit-locat). Its release tags there are named `detroit-locat-VERSION`.
+This repository is archived.
+
 [Website](http://rubyworks.github.com/detroit-locat) /
 [Report Issue](http://github.com/rubyworks/detroit-locat/issues) /
 [Development](http://github.com/rubyworks/detroit-locat)
